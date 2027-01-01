@@ -12,17 +12,17 @@ Data and analytics professional with experience spanning marketing analytics, bu
 
 ## Professional impact
 
-<img src="assets/impact.gif" width="100%" alt="Animated impact metrics: 12 hours saved monthly, 3+ integrated data sources, 1,000+ launch mentions monitored, 1M+ DataTel records and 150K+ QuickCart records." />
+<img src="asset/impact.gif" width="100%" alt="Animated impact metrics: 12 hours saved monthly, 3+ integrated data sources, 1,000+ launch mentions monitored, 1M+ DataTel records and 150K+ QuickCart records." />
 
 ## From data to decisions
 
-<img src="assets/lifecycle.gif" width="100%" alt="The data lifecycle from collection through data preparation and analysis to reporting and decisions, with engineering foundations supporting the cycle." />
+<img src="asset/lifecycle.gif" width="100%" alt="The data lifecycle from collection through data preparation and analysis to reporting and decisions, with engineering foundations supporting the cycle." />
 
 My professional work has centred on making data useful: bringing fragmented sources together, understanding performance, surfacing patterns and giving teams reporting they can act on. The engineering work extends that same approach into repeatable pipelines, data quality and analytical foundations.
 
 ## A career across data and systems
 
-<img src="assets/journey.gif" width="100%" alt="An animated upward career journey from Finance and Accounting through an MSc in Data Science and professional analytics experience at Nethermind, extending into Data Engineering." />
+<img src="asset/journey.gif" width="100%" alt="An animated upward career journey from Finance and Accounting through an MSc in Data Science and professional analytics experience at Nethermind, extending into Data Engineering." />
 
 ## Selected engineering projects
 
@@ -32,7 +32,7 @@ These projects demonstrate the engineering depth behind the analytics: handling 
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/datatel.gif" width="100%" alt="DataTel incremental ELT project animation" />
+<img src="asset/datatel.gif" width="100%" alt="DataTel incremental ELT project animation" />
 
 **DataTel — incremental ELT and analytical warehousing**
 
@@ -52,7 +52,7 @@ Consolidates customer, billing and network-session data into a BigQuery warehous
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/quickcart.gif" width="100%" alt="QuickCart transaction reconciliation project animation" />
+<img src="asset/quickcart.gif" width="100%" alt="QuickCart transaction reconciliation project animation" />
 
 **QuickCart — transaction and revenue reconciliation**
 
