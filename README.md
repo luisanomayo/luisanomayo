@@ -1,16 +1,48 @@
-# Hi, I'm Ame 👋
+<div align="center">
 
-I build data pipelines, most recently a production-style Airflow pipeline (**telecom-data-pipeline**) that ingests, validates, and loads telecom data into BigQuery with incremental watermarking and automated quality checks.
+<img src="assets/hero.gif" alt="Ame Avan-Nomayo — Data, made useful" width="100%" />
 
-At Nethermind, I own the full analytics lifecycle, sourcing and connecting to data, automating ingestion, transforming and modelling it, then building the dashboards and reports that inform marketing decisions. I completed AltSchool Africa's Data Engineering diploma to build deeper expertise in the pipeline and infrastructure side of that work.
+</div>
 
-## What I work with
+## What I work on
 
-- **Pipeline orchestration & scheduling** — Airflow (DAGs, watermarking, retries)
-- **Data warehousing** — BigQuery, PostgreSQL (staging → transform → merge patterns)
-- **Cloud infrastructure** — GCP (BigQuery, GCS, Pub/Sub), Docker
-- **Languages** — Python, SQL
+I work across data analytics, business intelligence and data systems — connecting operational data, building reporting workflows, and turning messy inputs into something teams can use.
 
-## Featured projects
+<table>
+<tr>
+<td align="center"><strong>~12 hrs</strong><br/>manual reporting saved each month</td>
+<td align="center"><strong>3+ sources</strong><br/>integrated into automated reporting</td>
+<td align="center"><strong>1,000+</strong><br/>launch mentions monitored</td>
+</tr>
+</table>
 
-See pinned repos below — `datatel-incremental-elt-pipeline` for batch orchestration and incremental loading, `wikipulse-streaming-pipeline` for real-time streaming ingestion.
+At Nethermind, I brought website, social and internal data into automated reporting, and built monitoring and AI-assisted workflows to support marketing and product teams.
+
+## Selected projects
+
+### DataTel — incremental ELT and warehouse modelling
+
+<img src="assets/datatel.gif" alt="Animated DataTel data flow from source systems through ingestion and BigQuery to analysis" width="100%" />
+
+Consolidates billing, network and CRM data into a BigQuery warehouse, with an orchestrated incremental ELT workflow.
+
+`Python` `SQL` `Airflow` `Docker` `BigQuery`
+
+### QuickCart — payment and revenue reconciliation
+
+<img src="assets/quickcart.gif" alt="Animated QuickCart reconciliation flow from orders through normalisation and SQL matching to reconciliation" width="100%" />
+
+Reconciles 150K+ order, payment and settlement records using documented matching rules to identify exceptions and establish a defensible revenue view.
+
+`Python` `SQL` `PostgreSQL`
+
+## Areas of practice
+
+- **Data integration:** API-based collection, ingestion and transformation
+- **Analytics and BI:** performance analysis, reporting and dashboards
+- **Data quality:** validation, matching, reconciliation and exception handling
+- **Automation:** workflow orchestration and AI-assisted processes
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/ame-avan-nomayo/) · [Email](mailto:luisanomayo@gmail.com)
