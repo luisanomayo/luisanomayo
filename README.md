@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.gif" width="100%" alt="Ame Avan-Nomayo — Data, analytics and the systems behind better decisions" />
+<img src="asset/hero.gif" width="100%" alt="Ame Avan-Nomayo — Data, analytics and the systems behind better decisions" />
 
 </div>
 
