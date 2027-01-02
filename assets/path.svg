@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" width="640" height="540" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Path from finance and accounting, to an MSc in Data Science, to analytics at Nethermind, to data engineering">
+<style>.draw{stroke-dasharray:1000;animation:d 8s ease-in-out infinite}@keyframes d{0%{stroke-dashoffset:1000}70%,100%{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dasharray:none}.dot{display:none}}</style>
+<rect width="640" height="540" rx="16" fill="#f3f6fb"/>
+<path d="M90 450 C260 520 520 450 480 340 C440 230 120 330 140 220 C160 100 340 150 480 90" fill="none" stroke="#d3dbe8" stroke-width="22" stroke-linecap="round"/>
+<path class="draw" pathLength="1000" d="M90 450 C260 520 520 450 480 340 C440 230 120 330 140 220 C160 100 340 150 480 90" fill="none" stroke="#4c5fc5" stroke-width="8" stroke-linecap="round"/>
+<circle cx="90" cy="450" r="12" fill="#c45a28" stroke="#fff" stroke-width="4"/>
+<circle cx="480" cy="340" r="12" fill="#c45a28" stroke="#fff" stroke-width="4"/>
+<circle cx="140" cy="220" r="22" fill="#087e8b" stroke="#fff" stroke-width="4"/>
+<circle cx="480" cy="90" r="22" fill="#20845b" stroke="#fff" stroke-width="4"/>
+<circle class="dot" r="10" fill="#172033"><animateMotion dur="8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.7;1" path="M90 450 C260 520 520 450 480 340 C440 230 120 330 140 220 C160 100 340 150 480 90"/></circle>
+<text x="30" y="400" font-size="22" font-weight="400" fill="#172033" text-anchor="start">Finance and accounting</text>
+<text x="445" y="352" font-size="22" font-weight="400" fill="#172033" text-anchor="end">MSc Data Science</text>
+<text x="180" y="220" font-size="30" font-weight="700" fill="#172033" text-anchor="start">Analytics</text>
+<text x="180" y="252" font-size="22" font-weight="400" fill="#172033" text-anchor="start">Nethermind</text>
+<text x="610" y="40" font-size="30" font-weight="700" fill="#172033" text-anchor="end">Data engineering</text>
+<text x="610" y="164" font-size="22" font-weight="400" fill="#172033" text-anchor="end">AltSchool and projects</text>
+</svg>
