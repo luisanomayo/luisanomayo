@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.gif" alt="Ame Avan-Nomayo — Data, made useful" width="100%" />
+<img src="asset/hero.gif" alt="Ame Avan-Nomayo — Data, made useful" width="100%" />
 
 [LinkedIn](https://www.linkedin.com/in/ame-avan-nomayo/) · [Email](mailto:luisanomayo@gmail.com) 
 
