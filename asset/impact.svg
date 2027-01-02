@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="230" viewBox="0 0 1100 230" role="img">
+<rect width="1100" height="230" rx="22" fill="#f5f8fc"/>
+<style>
+.t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill:#172033; }
+.m { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill:#526176; }
+.small { font-size:17px; }
+.label { font-size:16px; font-weight:650; letter-spacing:1.2px; }
+</style>
+
+<text x="42" y="48" class="label" fill="#526176">SELECTED OUTCOMES</text>
+<line x1="42" y1="68" x2="1058" y2="68" stroke="#d9e1eb" stroke-width="2"/>
+<g transform="translate(42,105)">
+ <text x="0" y="0" font-size="54" font-weight="750" class="t">12h</text>
+ <text x="0" y="34" class="m small">manual reporting saved</text>
+ <text x="0" y="58" class="m small">per month</text>
+</g>
+<line x1="285" y1="96" x2="285" y2="190" stroke="#d9e1eb" stroke-width="2"/>
+<g transform="translate(330,105)">
+ <text x="0" y="0" font-size="54" font-weight="750" fill="#087e8b">3+</text>
+ <text x="0" y="34" class="m small">marketing data sources</text>
+ <text x="0" y="58" class="m small">integrated for reporting</text>
+</g>
+<line x1="585" y1="96" x2="585" y2="190" stroke="#d9e1eb" stroke-width="2"/>
+<g transform="translate(630,105)">
+ <text x="0" y="0" font-size="54" font-weight="750" fill="#c45a28">1,000+</text>
+ <text x="0" y="34" class="m small">launch mentions</text>
+ <text x="0" y="58" class="m small">monitored</text>
+</g>
+<line x1="855" y1="96" x2="855" y2="190" stroke="#d9e1eb" stroke-width="2"/>
+<g transform="translate(895,105)">
+ <text x="0" y="0" font-size="54" font-weight="750" fill="#4c5fc5">1M+</text>
+ <text x="0" y="34" class="m small">DataTel records</text>
+ <text x="0" y="58" class="m small">150K+ QuickCart</text>
+</g>
+
+</svg>

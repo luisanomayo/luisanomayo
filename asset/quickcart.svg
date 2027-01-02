@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="635" height="250" viewBox="0 0 635 250" role="img">
+<rect width="635" height="250" rx="22" fill="#ffffff"/>
+<style>
+.t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill:#172033; }
+.m { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill:#526176; }
+.small { font-size:17px; }
+.label { font-size:16px; font-weight:650; letter-spacing:1.2px; }
+</style>
+
+<text x="34" y="42" class="label" fill="#c45a28">RECONCILIATION FLOW</text>
+<g class="t" font-size="17" font-weight="650" text-anchor="middle">
+ <rect x="25" y="75" width="150" height="66" rx="12" fill="#e8f4f5" stroke="#087e8b" stroke-width="2"/><text x="100" y="103">Orders</text><text x="100" y="124" class="m" font-size="14">150K+ records</text>
+ <rect x="225" y="75" width="150" height="66" rx="12" fill="#edf0fb" stroke="#4c5fc5" stroke-width="2"/><text x="300" y="103">Payments</text><text x="300" y="124" class="m" font-size="14">attempts</text>
+ <rect x="425" y="75" width="150" height="66" rx="12" fill="#fff1e9" stroke="#c45a28" stroke-width="2"/><text x="500" y="103">Settlements</text><text x="500" y="124" class="m" font-size="14">bank records</text>
+ <path d="M100 150 V175 H300 M300 150 V175 M500 150 V175 H300 V190" fill="none" stroke="#8292a8" stroke-width="3" stroke-linejoin="round"/>
+ <rect x="220" y="190" width="160" height="42" rx="10" fill="#e9f4ed" stroke="#20845b" stroke-width="2"/><text x="300" y="217">Reconcile</text>
+</g>
+
+</svg>

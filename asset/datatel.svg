@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="635" height="225" viewBox="0 0 635 225" role="img">
+<rect width="635" height="225" rx="22" fill="#ffffff"/>
+<style>
+.t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill:#172033; }
+.m { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill:#526176; }
+.small { font-size:17px; }
+.label { font-size:16px; font-weight:650; letter-spacing:1.2px; }
+</style>
+
+<text x="34" y="42" class="label" fill="#087e8b">DATA FLOW</text>
+<g class="t" font-size="17" font-weight="650" text-anchor="middle">
+ <rect x="34" y="75" width="145" height="66" rx="12" fill="#e8f4f5" stroke="#087e8b" stroke-width="2"/><text x="106" y="103">Source</text><text x="106" y="124" class="m" font-size="14">systems × 3</text>
+ <path d="M185 108 H235" stroke="#8292a8" stroke-width="3"/><path d="M225 99 L237 108 L225 117" fill="none" stroke="#8292a8" stroke-width="3"/>
+ <rect x="245" y="75" width="145" height="66" rx="12" fill="#edf0fb" stroke="#4c5fc5" stroke-width="2"/><text x="317" y="103">Incremental</text><text x="317" y="124" class="m" font-size="14">ELT</text>
+ <path d="M396 108 H446" stroke="#8292a8" stroke-width="3"/><path d="M436 99 L448 108 L436 117" fill="none" stroke="#8292a8" stroke-width="3"/>
+ <rect x="456" y="75" width="145" height="66" rx="12" fill="#fff1e9" stroke="#c45a28" stroke-width="2"/><text x="528" y="103">BigQuery</text><text x="528" y="124" class="m" font-size="14">warehouse</text>
+</g>
+<text x="34" y="190" class="m small">Watermarks · validation · quarantine · orchestration</text>
+
+</svg>
