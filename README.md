@@ -82,8 +82,8 @@ Cleans transaction logs and reconciles internal payment records against bank set
 
 | Area | Capabilities and tools |
 |---|---|
-| Analytics & BI | Performance analysis, KPI development, reporting, Looker Studio, Tableau, Plotly |
+| Analytics & BI | Performance analysis, KPI development, reporting, Looker Studio, Plotly |
 | Data integration | APIs, Python, SQL, Pandas, ETL/ELT |
 | Data quality & modelling | Validation, reconciliation, transformation, analytical data models |
-| Orchestration & platforms | Airflow, Docker, GCP, BigQuery, PostgreSQL |
-| Applied AI & NLP | LLM APIs, scikit-learn, sentiment analysis, topic modelling |
+| Orchestration & platforms | Airflow, Docker, GCP, PostgreSQL |
+| Applied AI & NLP | LLM APIs, sentiment analysis, topic modelling |
