@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/36841345?v=4" width="150" height="150" alt="Ame Avan-Nomayo" />
+<img src="assets/hero.gif" alt="Ame Avan-Nomayo — Data, made useful" width="100%" />
 
-# Ame Avan-Nomayo
+</div>
 
-**Data & Analytics Professional**
+<div>
+Turning fragmented data into useful insight, and building the systems that make it repeatable.
 
-I work in marketing analytics and business intelligence, and I also build the data systems behind that work.
-
-[LinkedIn](https://www.linkedin.com/in/ame-avan-nomayo/) · [Email](mailto:luisanomayo@gmail.com) · [GitHub](https://github.com/luisanomayo)
+[LinkedIn](https://www.linkedin.com/in/ame-avan-nomayo/) · [Email](mailto:luisanomayo@gmail.com) 
 
 </div>
 
