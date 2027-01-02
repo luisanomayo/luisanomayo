@@ -4,8 +4,9 @@
 
 </div>
 
-<div>
-Turning fragmented data into useful insight, and building the systems that make it repeatable.
+<div align="center">
+
+Data and analytics professional with experience spanning analytics, business intelligence, data integration and applied AI.
 
 [LinkedIn](https://www.linkedin.com/in/ame-avan-nomayo/) · [Email](mailto:luisanomayo@gmail.com) 
 
@@ -17,7 +18,7 @@ Exposure to the broader data lifecycle through this work led to a deeper focus o
 
 ## How I work with data
 
-<img src="assets/lifecycle.svg" width="100%" alt="Collect, prepare, analyse, communicate" />
+<img src="assets/lifecycle.svg" width="100%"  alt="Collect, prepare, analyse, communicate" />
 
 ## My path
 
@@ -27,7 +28,7 @@ Exposure to the broader data lifecycle through this work led to a deeper focus o
 
 ### DataTel — incremental ELT and analytical warehousing
 
-<img src="assets/datatel.svg" width="100%" alt="DataTel pipeline: three source systems flow through incremental ELT into a BigQuery warehouse." />
+<img src="assets/datatel.svg" width="80%" alt="DataTel pipeline: three source systems flow through incremental ELT into a BigQuery warehouse." />
 
 **1M+ records** across three operational systems.
 
