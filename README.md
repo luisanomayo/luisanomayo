@@ -1,26 +1,25 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/36841345?v=4" width="150" height="150" alt="Ame Avan-Nomayo" />
+<img src="assets/hero.gif" alt="Ame Avan-Nomayo — Data, made useful" width="100%" />
 
-# Ame Avan-Nomayo
-
-**Data & Analytics · Business Intelligence · Data Integration · Applied AI**
-
-Turning fragmented data into useful insight — and building the systems that make it repeatable.
-
-[LinkedIn](https://www.linkedin.com/in/ame-avan-nomayo/) · [Email](mailto:luisanomayo@gmail.com) · [GitHub](https://github.com/luisanomayo)
+[LinkedIn](https://www.linkedin.com/in/ame-avan-nomayo/) · [Email](mailto:luisanomayo@gmail.com) 
 
 </div>
 
-## Profile
+At Nethermind, I owned marketing data from source to dashboard. I brought website, social media and product data into automated reporting, saving about 12 hours of manual work a month, and built AI-assisted tools for lead classification, product sentiment analysis and brand monitoring.
 
-Data and analytics professional with experience spanning marketing analytics, business intelligence, data integration and applied AI. At Nethermind, worked across website, social media and product data to analyse performance, develop reporting solutions and support business decisions. Integrated multiple marketing data sources into automated reporting and dashboards, reducing manual reporting effort by approximately **12 hours per month**, while also developing AI-assisted solutions for lead classification, product sentiment analysis and brand monitoring. Exposure to the broader data lifecycle through this work led to a deeper focus on data engineering, developing capabilities in ETL/ELT pipeline development, workflow orchestration, streaming data and analytical warehousing.
+This work exposed me to the broader data lifecycle and led to a deeper focus on data engineering, building capabilities in ETL/ELT pipeline development, workflow orchestration, streaming data, and analytical warehousing through Altschool's data engineering program.
+
 
 ## Professional impact
 
-<img src="asset/impact.svg" width="100%" alt="Selected outcomes: 12 hours of manual reporting saved monthly, 3+ marketing data sources integrated, 1,000+ launch mentions monitored, and project data volumes of 1M+ and 150K+ records." />
-
-## From data to decisions
+<table>
+<tr>
+<td align="center"><strong>~12 hrs</strong><br/>manual reporting saved each month</td>
+<td align="center"><strong>3+ sources</strong><br/>integrated into automated reporting</td>
+<td align="center"><strong>1,000+</strong><br/>launch mentions monitored</td>
+</tr>
+</table>
 
 <img src="asset/lifecycle.svg" width="100%" alt="Data approach: collect, prepare, analyse and communicate, supported by reliable pipelines, data quality, orchestration and analytical models." />
 
@@ -30,9 +29,9 @@ My professional work has centred on making data useful: bringing fragmented sour
 
 <img src="asset/journey.svg" width="100%" alt="Career journey from Finance and Accounting to an MSc in Data Science, marketing analytics at Nethermind, and further development in Data Engineering." />
 
-## Selected engineering projects
+## Projects
 
-These projects demonstrate the engineering depth behind the analytics: handling operational data, defining transformation rules, validating records and producing trustworthy analytical outputs.
+These projects demonstrate depth behind the analytics: handling operational data, defining transformation rules, validating records and producing trustworthy analytical outputs.
 
 <table>
 <tr>
