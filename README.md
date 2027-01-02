@@ -14,7 +14,7 @@ I work in marketing analytics and business intelligence, and I also build the da
 
 At Nethermind, I owned marketing data from source to dashboard. I brought website, social media and product data into automated reporting, saving about 12 hours of manual work a month, and built AI-assisted tools for lead classification, product sentiment analysis and brand monitoring.
 
-That work drew me further into data engineering. Through AltSchool Africa's data engineering diploma, I've built ETL/ELT, orchestration, streaming and warehousing projects.
+Exposure to the broader data lifecycle through this work led to a deeper focus on data engineering, developing capabilities in ETL/ELT pipeline development, workflow orchestration, streaming data and analytical warehousing.
 
 ## How I work with data
 
